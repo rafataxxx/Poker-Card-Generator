@@ -1,0 +1,48 @@
+body {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #077d07;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.card {
+width: 250px;
+height: 350px;
+background-color: white;
+border-radius: 15px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+padding: 20px;
+box-sizing: border-box;
+font-size: 50px;
+}
+
+.number {
+text-align: center;
+font-size: 80px;
+font-weight: bold;
+}
+
+
+.suit.bottom {
+transform: rotate(180deg);
+text-align: left;
+}
+
+
+.heart,
+.diamond {
+color: red;
+}
+
+.spade,
+.club {
+ color: black;
+}
